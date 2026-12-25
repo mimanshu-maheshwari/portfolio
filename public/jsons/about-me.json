@@ -128,7 +128,7 @@
      {
       "title": "Blockchain dApp with Besu, Java, Spring and Web3j",
       "description": "A hands-on, project-based course that guides you through building a Java service for a simulated stablecoin bridge. Starting from an empty project, you’ll connect a banking simulator, Kafka, PostgreSQL, and Hyperledger Besu to follow deposits through token minting—and redemptions through token burning and payout. Along the way, you’ll learn practical blockchain and distributed-systems concepts, including transaction safety, crash recovery, auditing, and reconciliation.",
-      "link": "https://img.shields.io/badge/Status-Completed-E3B341?style=flat-square",
+      "link": "https://mimanshu-maheshwari.github.io/wusd-blockchain-tutorial",
       "image": "wusd_screenshot.png"
     },
     {
