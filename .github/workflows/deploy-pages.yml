@@ -29,8 +29,15 @@ jobs:
       - name: Build the portfolio
         run: npm run build -- --configuration production --base-href /portfolio/
 
-      - name: Add the Angular route fallback
-        run: cp dist/portfolio/browser/index.html dist/portfolio/browser/404.html
+      - name: Create HTML entry points for Angular routes
+        working-directory: dist/portfolio/browser
+        run: |
+          # GitHub Pages serves <route>.html at /<route> with HTTP 200.
+          # Keep these paths in sync with src/app/app-routing.module.ts.
+          for route in about profiles projects publications contact; do
+            cp index.html "$route.html"
+          done
+          cp index.html 404.html
 
       - name: Upload the Pages artifact
         uses: actions/upload-pages-artifact@v3
