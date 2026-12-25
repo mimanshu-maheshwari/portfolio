@@ -16,13 +16,14 @@
     "Software Engineer",
     "Code Enthusiast",
     "Generative AI Enthusiast",
-    "Rustacean"
+    "Rustacean",
+    "Blockchain Developer"
   ],
   "details": [
     {
       "label": "About Me",
       "details": [
-        "I am a Backend Engineer with 5+ years of experience designing and operating high-throughput distributed systems across enterprise and cloud-native environments. I specialize in real-time data streaming, microservices architecture, and backend reliability engineering — with deep hands-on expertise in Kafka, Flink, Spark, Kubernetes, and Java. I am passionate about building systems that are fast, fault-tolerant, and built to scale, while also exploring the frontier of Generative AI to drive smarter, more automated solutions. Whether it's optimizing a pricing engine serving millions of decisions a day or architecting streaming pipelines processing hundreds of gigabytes in real time, I thrive on solving complex infrastructure challenges with clean, pragmatic engineering."
+        "I am a Backend Engineer with 6+ years of experience designing and operating high-throughput distributed systems across enterprise and cloud-native environments. I specialize in real-time data streaming, microservices architecture, and backend reliability engineering — with deep hands-on expertise in Kafka, Flink, Spark, Kubernetes, and Java. I am passionate about building systems that are fast, fault-tolerant, and built to scale, while also exploring the frontier of Generative AI to drive smarter, more automated solutions. Whether it's optimizing a pricing engine serving millions of decisions a day or architecting streaming pipelines processing hundreds of gigabytes in real time, I thrive on solving complex infrastructure challenges with clean, pragmatic engineering."
       ]
     },
     {
@@ -124,6 +125,12 @@
     ]
   },
   "publications": [
+     {
+      "title": "Blockchain dApp with Besu, Java, Spring and Web3j",
+      "description": "A hands-on, project-based course that guides you through building a Java service for a simulated stablecoin bridge. Starting from an empty project, you’ll connect a banking simulator, Kafka, PostgreSQL, and Hyperledger Besu to follow deposits through token minting—and redemptions through token burning and payout. Along the way, you’ll learn practical blockchain and distributed-systems concepts, including transaction safety, crash recovery, auditing, and reconciliation.",
+      "link": "https://img.shields.io/badge/Status-Completed-E3B341?style=flat-square",
+      "image": "wusd_screenshot.png"
+    },
     {
       "title": "How to use Rust for AI",
       "description": "A Comprehensive guide on implementing Gen AI with rust.",
